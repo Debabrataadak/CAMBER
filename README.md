@@ -83,8 +83,8 @@ To list all changes:
 grep -rn -E '(!|#) *modified' camb fortran
 ```
 
-All other files, including the upstream development files (`.devcontainer/`, `AGENTS.md`, `CONTRIBUTING.md`,
-`CHANGELOG.md`), are unchanged from CAMB.
+All other files, including the upstream development files (`.devcontainer/`, `AGENTS.md`, `CHANGELOG.md`), are
+unchanged from CAMB.
 
 ## Citation
 

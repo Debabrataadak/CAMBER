@@ -53,8 +53,6 @@ For development, install with dev dependencies and setup pre-commit hooks::
     pip install -e ./CAMB[dev] [--user]
     git config core.hooksPath .githooks
 
-See `CONTRIBUTING.md <CONTRIBUTING.md>`_ for full development setup instructions.
-
 You will need gfortran installed to compile (usually included with gcc by default; ifort and, experimentally,
 LLVM flang also work, see `fortran_compilers.rst <docs/source/fortran_compilers.rst>`_).
 If you have gfortran installed, "python setup.py make" (and other standard setup commands) will build the Fortran
